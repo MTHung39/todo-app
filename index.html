@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>To-Do List</h1>
+    <button id="btnTheme">Dark mode</button>
+
+    <form id="todoForm">
+        <input type="text" id="taskInput" placeholder="Nhập công việc...">
+        <button type="submit">Thêm</button>
+    </form>
+
+    <input type="text" id="searchInput" placeholder="Tìm kiếm công việc...">
+
+    <div class="controls">
+        <select id="filter">
+            <option value="all">Tất cả</option>
+            <option value="active">Đang làm</option>
+            <option value="completed">Đã hoàn thành</option>
+        </select>
+
+        <select id="sort">
+            <option value="newest">Mới nhất</option>
+            <option value="oldest">Cũ nhất</option>
+            <option value="az">A -> Z</option>
+            <option value="za">Z -> A</option>
+        </select>
+    </div>
+
+    <ul id="taskList"></ul>
+    <p id="counter">Còn 0 công việc chưa xong.</p>
+    <p id="stats">Tổng: 0 | Hoàn thành: 0 | Chưa xong: 0</p>
+
+    <button id="btnClear">Xóa tất cả</button>
+
+    <footer>Created by MTHưng</footer>
+    <script src="to-do.js"></script>
+
+</body>
+</html>
